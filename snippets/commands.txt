@@ -1,0 +1,15 @@
+gcc -v
+sudo apt-get install gcc
+sudo apt-get install build-essential
+
+sudo apt install clang
+
+
+##Windows
+winlibs
+https://www.youtube.com/watch?v=8jLOx1hD3_o&t=1059s
+g++ --version
+clang++ --version
+mingw64\bin
+
+

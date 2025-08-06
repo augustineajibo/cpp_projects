@@ -1,0 +1,95 @@
+//This brings in the iostream library
+#include<iostream>
+#include<string>
+
+int addNumbers(int firstNumber, int secondNumber) {
+    // Function to add two numbers
+    int sum = firstNumber + secondNumber;
+    return sum;
+}
+
+int subtractNumbers(int first_param, int second_param) {
+    // Function to subtract two numbers
+    int diff = first_param - second_param;
+    return diff;
+}
+
+int multiplyNumbers(int first_param, int second_param) {
+    // Function to multiply two numbers
+    int product = first_param * second_param;
+    return product;
+}
+
+int main(int argc, char **argv) {
+    //printing names in new lines
+    std::cout << "AJIBO" << std::endl;
+    std::cout << "CHINENYE" << std::endl;
+    std::cout<< "CHUKWUNONSO" << std::endl;
+    std::cout << "CHUKWUDI" << std::endl;
+    std::cout<< "CHUKWUMA" << std::endl;
+
+
+    int firstNumber = 12;
+    int secondNumber = 8;
+    int sum = firstNumber + secondNumber;
+    int difference = firstNumber - secondNumber;
+
+    
+
+    std::cout << "The sum of the two numbers is:  " << sum << std::endl;
+    std::cout << "The difference of the two numbers is:  " << difference << std::endl;
+    std::cout << "The sum is: " << sum << std::endl;
+
+    //sum = addNumbers(firstNumber, secondNumber);
+    sum = addNumbers(34, 23);
+    std::cout << "The sum of 34 and 23 is: " << addNumbers(34,23) << std::endl;
+
+    int result= addNumbers(45, 55);
+    std::cout << "The sum of 45 and 55 is: " << result << std::endl;
+
+    int result2 = subtractNumbers(100, 50);
+    std::cout << "The difference of 100 and 50 is: " << result2 << std::endl;
+
+    int result3 = multiplyNumbers(6, 7);
+    std::cout << "The product of 6 and 7 is: " << result3 << std::endl;
+
+    int age{25};
+    std::cout<<"The number is: "<<age<<std::endl;
+    
+    std::cerr << "std::cerr output: Something went wrong" << std::endl;
+
+    std::clog << "std::clog output: This is a log message" << std::endl;
+
+    int age1;
+    std::string name;
+
+    std::cout <<"Please type your name and age: "<<std::endl;
+
+    //std::cin>>name;
+    //std::cin>>age1;
+
+
+    std::cin >> name >> age1;
+    std::cout << "Hello " << name << "! You are " << age1 << " years old." << std::endl;
+
+    
+    
+    /*int new_age;
+    std::cout << "Please type in your age: " << std::endl;
+    std::cin >> new_age;
+
+
+    std::string full_name;
+    std::cout <<"Please type in  your full name : " << std::endl;
+    std::getline(std::cin,full_name);
+
+    std::cout <<"Hello " << full_name << "! Your are "<< new_age << " years old." << std::endl;
+
+
+    std::cout << "End of program." << std::endl;*/
+
+    
+    return 0;
+
+}
+
